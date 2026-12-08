@@ -1,0 +1,11 @@
+{
+  "repository": "alchaincyf/huashu-motion",
+  "commit": "0272906902c33c796a81637545905ea7f2b81c5a",
+  "files": {
+    "runtime/clip/lib/motion.js": "motion.js",
+    "runtime/clip/lib/typo.js": "typo.js",
+    "runtime/clip/LICENSE": "LICENSE",
+    "runtime/three/three.min.js": "three.min.js",
+    "runtime/three/LICENSE": "THREE-LICENSE.txt"
+  }
+}

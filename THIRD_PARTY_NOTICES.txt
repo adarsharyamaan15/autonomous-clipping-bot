@@ -1,0 +1,34 @@
+Studio uses Electron and npm libraries. Their upstream license files are installed with npm dependencies.
+Electron: MIT. Chromium notices: https://electronjs.org/docs/latest/tutorial/application-distribution
+Next.js / React / Express / Zod: upstream licenses in node_modules.
+Geist: SIL Open Font License 1.1, https://github.com/vercel/geist-font
+Kokoro ONNX: MIT, https://github.com/thewh1teagle/kokoro-onnx
+Kokoro-82M model: Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M
+Whisper and whisper.cpp: MIT, https://github.com/ggml-org/whisper.cpp
+Ollama: MIT, https://github.com/ollama/ollama
+Qwen3-4B: Apache 2.0, https://huggingface.co/Qwen/Qwen3-4B
+FFmpeg is installed separately via Homebrew. Its license depends on build options.
+Motion integration (2026-11-15)
+
+Huashu Motion: https://github.com/alchaincyf/huashu-motion
+Pinned revision 0272906902c33c796a81637545905ea7f2b81c5a.
+Selected timing and typography modules are bundled in vendor/huashu under MIT.
+The bundled Three.js build retains its own MIT notice in THREE-LICENSE.txt.
+GSAP, the author mascot, sample films and external font collections are not bundled.
+
+Earshot: https://github.com/Leonxlnx/earshot
+Pinned revision 4ac3d2ac2b151e1c23376f9ce7f3047a17050013, MIT.
+Only the license and provenance are retained in vendor/earshot; the optional
+generator source is not bundled. Three procedural sound effects were built by
+scripts/build-motion-sounds.py. To regenerate, obtain the pinned upstream checkout
+and set EARSHOT_SOURCE to its directory; install numpy and scipy separately. Their IDs and provenance are in vendor/sounds/manifest.json.
+Runtime playback requires no Earshot models, paid API or Python installation.
+
+Garden Skills: https://github.com/ConardLi/garden-skills
+Pinned revision 9578a34edf3c359da23d8a632b72790834961d11, MIT.
+Selected style references and license are retained in vendor/references.
+Studio uses compact guidance and fixed renderable styles rather than executing
+downloaded agent skills or model-generated code.
+
+Reanimate informed the local reference activity-analysis workflow. No Reanimate
+runtime is bundled. LTS is not bundled because no distribution license was found.

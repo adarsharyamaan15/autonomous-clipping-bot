@@ -1,0 +1,16 @@
+{
+  "garden": {
+    "repository": "ConardLi/garden-skills",
+    "commit": "9578a34edf3c359da23d8a632b72790834961d11",
+    "use": "Style references for compact model guidance, not executable skills"
+  },
+  "reanimate": {
+    "repository": "NiazMorshed2007/reanimate",
+    "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+    "use": "Reference for activity-curve comparison approach; no copied runtime"
+  },
+  "LTS": {
+    "repository": "loaiwalid07/LTS",
+    "use": "Not bundled; no license found; Studio retains its existing local transcription and clipping implementation"
+  }
+}

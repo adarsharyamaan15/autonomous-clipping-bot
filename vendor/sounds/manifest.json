@@ -1,0 +1,149 @@
+{
+  "reveal": {
+    "soundId": "swish/soft",
+    "duration": 0.8826458333333334,
+    "peakSeconds": 0.1095,
+    "checks": {
+      "ok": true,
+      "warnings": [],
+      "notes": [],
+      "summary": "swish/soft: clean",
+      "measures": {
+        "clicks": 0,
+        "edge_db": -240.0,
+        "clip_runs": 0,
+        "overs": 0,
+        "dc_db": -120.0,
+        "ring_z": 4.8,
+        "trunc_db": null,
+        "silence_ms": 0.0,
+        "bump_db": 5.4,
+        "attack_ms": 7.5,
+        "t40_ms": 350.0,
+        "crest_db": 12.7,
+        "res_db": 5.1,
+        "res_hz": 2614,
+        "peak_dbfs": -18.0,
+        "live_ms": 319.75
+      },
+      "glide": {
+        "tonal_share": 0.22,
+        "rise_st": 0.0,
+        "from_s": null,
+        "to_s": null
+      },
+      "layers": {
+        "attacks": [
+          0.102
+        ],
+        "count": 1,
+        "pre_swell_ms": 45.0
+      },
+      "context": {
+        "category": "swish",
+        "sound": "swish/soft"
+      }
+    },
+    "license": "MIT",
+    "source": "https://github.com/Leonxlnx/earshot",
+    "commit": "4ac3d2ac2b151e1c23376f9ce7f3047a17050013"
+  },
+  "focus": {
+    "soundId": "ui_pop/soft",
+    "duration": 0.18045833333333333,
+    "peakSeconds": 0.0415,
+    "checks": {
+      "ok": true,
+      "warnings": [],
+      "notes": [],
+      "summary": "ui_pop/soft: clean",
+      "measures": {
+        "clicks": 0,
+        "edge_db": -240.0,
+        "clip_runs": 0,
+        "overs": 0,
+        "dc_db": -130.2,
+        "ring_z": 4.1,
+        "trunc_db": null,
+        "silence_ms": 0.0,
+        "bump_db": 0.0,
+        "attack_ms": 6.5,
+        "t40_ms": 110.0,
+        "crest_db": 8.2,
+        "res_db": 19.5,
+        "res_hz": 1115,
+        "peak_dbfs": -18.0,
+        "live_ms": 126.25
+      },
+      "glide": {
+        "tonal_share": 0.36,
+        "rise_st": 0.0,
+        "from_s": null,
+        "to_s": null
+      },
+      "layers": {
+        "attacks": [
+          0.033
+        ],
+        "count": 1,
+        "pre_swell_ms": 0.0
+      },
+      "context": {
+        "category": "ui_pop",
+        "sound": "ui_pop/soft"
+      }
+    },
+    "license": "MIT",
+    "source": "https://github.com/Leonxlnx/earshot",
+    "commit": "4ac3d2ac2b151e1c23376f9ce7f3047a17050013"
+  },
+  "land": {
+    "soundId": "knock/wood",
+    "duration": 0.153625,
+    "peakSeconds": 0.0155,
+    "checks": {
+      "ok": true,
+      "warnings": [],
+      "notes": [],
+      "summary": "knock/wood: clean",
+      "measures": {
+        "clicks": 0,
+        "edge_db": -240.0,
+        "clip_runs": 0,
+        "overs": 0,
+        "dc_db": -122.3,
+        "ring_z": 5.4,
+        "trunc_db": null,
+        "silence_ms": 0.0,
+        "bump_db": 0.0,
+        "attack_ms": 1.0,
+        "t40_ms": 100.0,
+        "crest_db": 15.1,
+        "res_db": 4.5,
+        "res_hz": 1165,
+        "peak_dbfs": -18.0,
+        "live_ms": 77.75
+      },
+      "glide": {
+        "tonal_share": 0.4,
+        "rise_st": 0.0,
+        "from_s": null,
+        "to_s": null
+      },
+      "layers": {
+        "attacks": [
+          0.022
+        ],
+        "count": 1,
+        "pre_swell_ms": 0.0
+      },
+      "context": {
+        "category": "knock",
+        "sound": "knock/wood"
+      }
+    },
+    "license": "MIT",
+    "source": "https://github.com/Leonxlnx/earshot",
+    "commit": "4ac3d2ac2b151e1c23376f9ce7f3047a17050013"
+  }
+}

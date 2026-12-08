@@ -1,0 +1,35 @@
+{
+  "name": "autonomous-clipping-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "next build",
+    "start": "NODE_ENV=production node server.mjs",
+    "mcp": "node scripts/mcp.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "desktop": "electron .",
+    "claude:login": "claude auth login",
+    "claude:status": "claude auth status"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "busboy": "^1.6.0",
+    "express": "^5.1.0",
+    "next": "^16.0.0",
+    "playwright-core": "^1.65.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.6.7"
+  },
+  "main": "desktop/main.cjs",
+  "devDependencies": {
+    "@anthropic-ai/claude-code": "^2.1.322",
+    "electron": "^45.3.0"
+  },
+  "description": "Local macOS video clipping and narrated video production with consent-gated AI workflows",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

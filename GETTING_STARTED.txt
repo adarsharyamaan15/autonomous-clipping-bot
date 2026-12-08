@@ -1,0 +1,13 @@
+Clipping Studio for macOS
+
+Source checkout: follow README.md (npm ci, local tools setup, npm run build,
+then npm run desktop). Start Studio.command works after installation/build.
+
+Packaged app: run Setup Local Tools.command, then open Studio.app. This is an
+unsigned development build, not a notarized distribution. Install Google Chrome
+for enhanced motion graphics. No credentials or AI model weights are bundled.
+
+Local footage can be transcribed and clipped using whisper.cpp and FFmpeg.
+Automatic planning needs Claude Code authentication or a local Ollama model.
+Optional accounts are configured through Connections; see DESKTOP_SETUP.md.
+Review every generated export before sharing. Studio does not publish videos.

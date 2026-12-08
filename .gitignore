@@ -1,0 +1,41 @@
+# Dependencies, builds and local tooling
+node_modules/
+.next/
+dist/
+coverage/
+.media-tools/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# Private project state, media, models and exports
+.data/
+output/
+models/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+!vendor/sounds/*.wav
+*.onnx
+*.bin
+*.gguf
+*.zip
+
+# Credentials and machine state
+.env*
+*.pem
+*.key
+*.p12
+*.enc
+mcp-token
+connection.json
+*credentials*.json
+*token*.json
+*.log
+.DS_Store
+.AppleDouble
