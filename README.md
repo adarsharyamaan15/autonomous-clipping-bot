@@ -125,4 +125,4 @@ See [VERIFICATION.md](VERIFICATION.md) for the current test results and connecte
 
 macOS is the supported workflow. The app is not a signed/notarized release. The optional packaging script is not a cross-platform installer. Keep the app open while processing. Motion fallbacks and approximate captions are reported and need review.
 
-Third-party notices and upstream licenses are preserved in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and `vendor/`. A license for the original application code has not yet been selected.
+Third-party notices and upstream licenses are preserved in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) and `vendor/`. Original application code is licensed under the [MIT License](LICENSE); bundled third-party components retain their own licenses.
