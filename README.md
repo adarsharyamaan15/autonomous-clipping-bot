@@ -1,3 +1,19 @@
+ <div align="center">
+
+<img src="./banner.png" width="100%" alt="Clipping Studio"/>
+
+# Clipping Studio
+
+AI-powered video processing and short-form content automation.
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-267D8D?style=for-the-badge)
+![Video](https://img.shields.io/badge/Video_Automation-65B8AD?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-181717?style=for-the-badge&logo=github)
+
+</div>
+
+--- 
+
 # Clipping Studio
 
 Created by Adarsh Aryamaan.
